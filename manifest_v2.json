@@ -3,7 +3,7 @@
     "id": "979808744900",
     "restype": "watchface",
     "name": "原创表盘 眩晕",
-    "description": "74 的原创表盘「眩晕」\n\n- 创意数字「眩晕」设计，在不失可读性的前提下，为数字添加虚影效果\n\n- 可选多色数字，小时可选【红、橙、蓝、绿、青、蓝、紫、粉】\n\n- 相册表盘特性，可自选壁纸应用（设置方法见 介绍图最后）\n\n- 可选进度条样式：【电量、睡眠、卡路里、步数、高强度、站立】\n\n- 镂空 AOD 数字设计\n\n💡提示：推荐应用壁纸的时候，使用深色系壁纸，或降低图片的透明度。",
+    "description": "74 的原创表盘「眩晕」\n\n- 创意数字「眩晕」设计，在不失可读性的前提下，为数字添加虚影效果\n\n- 可选多色数字，小时可选【红、橙、蓝、绿、青、蓝、紫、粉】\n\n- 相册表盘特性，可自选壁纸应用（设置方法见 介绍图最后）\n\n- 可选进度条样式：【电量、睡眠、卡路里、步数、高强度、站立】\n\n- 镂空 AOD 数字设计\n\n- 💡提示：推荐应用壁纸的时候，使用深色系壁纸，或降低图片的透明度。\n\n- 2026/12/7更新：新增 Xiaomi Watch S4 支持",
     "preview": [
       "media/preview0.png",
       "media/preview1.png",
@@ -77,6 +77,26 @@
     "xmws5": {
       "version": "1.0.0",
       "file_name": "downloads/眩晕 for S5 v1.0.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/眩晕 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/眩晕 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/眩晕 for S4 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/眩晕 for S4 v1.0 by hrsthrt74.bin",
       "versionCode": 65536
     }
   },
